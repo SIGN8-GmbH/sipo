@@ -1153,8 +1153,6 @@ msgstr "Veprim"
 #: apps/remix/app/components/tables/organisation-groups-table.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
@@ -1173,7 +1171,6 @@ msgstr "Veprime"
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains.$id.tsx
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
 #: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings._index.tsx
 msgid "Active"
 msgstr "Aktive"
@@ -1227,14 +1224,6 @@ msgstr "Shtoni të gjitha fushat e rëndësishme për secilin marrës."
 msgid "Add all relevant placeholders for each recipient."
 msgstr "Shtoni të gjitha vendin mbajtëset për çdo marrës."
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Add an authenticator to serve as a secondary authentication method for signing documents."
-msgstr "Shtoni një autentifikues që të shërbejë si një metodë sekondare e autentifikimit për të nënshkruar dokumentet."
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Add an authenticator to serve as a secondary authentication method when signing in, or when signing documents."
-msgstr "Shtoni një autentifikues që të shërbejë si një metodë sekondare e autentifikimit kur të hyni, ose kur të nënshkruani dokumentet."
-
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-settings-dialog.tsx
 #: packages/ui/primitives/document-flow/add-settings.tsx
 msgid "Add an external ID to the document. This can be used to identify the document in external systems."
@@ -1283,7 +1272,9 @@ msgstr ""
 
 #: apps/remix/app/components/general/document/document-edit-form.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-fields-page.tsx
+#: apps/remix/app/components/general/envelope-editor/envelope-editor-fields-page.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-upload-page.tsx
+#: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
 #: apps/remix/app/components/general/template/template-edit-form.tsx
 msgid "Add Fields"
@@ -1581,10 +1572,6 @@ msgstr "Llojet e lejuara të nënshkrimit"
 #: apps/remix/app/components/tables/admin-claims-table.tsx
 msgid "Allowed teams"
 msgstr "Ekipet e lejuara"
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Allows authenticating using biometrics, password managers, hardware keys, etc."
-msgstr "Lejon autentifikimin duke përdorur biometrinë, menaxherët e fjalëkalimeve, çelësat e pajisjes, etj."
 
 #: apps/remix/app/components/dialogs/ai-field-detection-dialog.tsx
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
@@ -2209,7 +2196,6 @@ msgid "Background Jobs"
 msgstr ""
 
 #: apps/remix/app/components/forms/2fa/disable-authenticator-app-dialog.tsx
-#: apps/remix/app/components/forms/signin.tsx
 msgid "Backup Code"
 msgstr "Kodi i Rezervimit"
 
@@ -2696,6 +2682,10 @@ msgstr ""
 msgid "Close"
 msgstr "Mbyll"
 
+#: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
+msgid "Close menu"
+msgstr ""
+
 #: apps/remix/app/components/embed/authoring/configure-document-advanced-settings.tsx
 msgid "Communication"
 msgstr "Komunikimi"
@@ -2824,7 +2814,6 @@ msgid "Configure Template"
 msgstr "Konfiguro Shabllonin"
 
 #. placeholder {0}: parseMessageDescriptor( _, FRIENDLY_FIELD_TYPE[currentField.type], )
-#. placeholder {0}: parseMessageDescriptor( _, FRIENDLY_FIELD_TYPE[currentField.type], )
 #: apps/remix/app/components/embed/authoring/field-advanced-settings-drawer.tsx
 #: packages/ui/primitives/document-flow/add-fields.tsx
 #: packages/ui/primitives/template-flow/add-template-fields.tsx
@@ -2876,7 +2865,6 @@ msgid "Confirm Email"
 msgstr ""
 
 #: apps/remix/app/components/forms/send-confirmation-email.tsx
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 msgid "Confirmation email sent"
 msgstr "Emaili i konfirmimit u dërgua"
 
@@ -3024,6 +3012,10 @@ msgstr "Kopjo lidhjen për ndarje"
 #: apps/remix/app/components/dialogs/template-direct-link-dialog.tsx
 msgid "Copy Shareable Link"
 msgstr "Kopjo lidhjen për ndarje"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Copy signing link"
+msgstr ""
 
 #: apps/remix/app/components/general/document/document-page-view-recipients.tsx
 #: apps/remix/app/components/general/document/document-recipient-link-copy-dialog.tsx
@@ -3849,6 +3841,7 @@ msgctxt "Audit log format"
 msgid "Document access auth updated"
 msgstr ""
 
+#: apps/remix/app/components/general/document/document-page-view-dropdown.tsx
 #: apps/remix/app/components/tables/documents-table-action-dropdown.tsx
 msgid "Document actions"
 msgstr ""
@@ -4228,7 +4221,6 @@ msgid "Domain re-registered"
 msgstr ""
 
 #: apps/remix/app/routes/_unauthenticated+/reset-password.$token.tsx
-#: apps/remix/app/routes/_unauthenticated+/signin.tsx
 msgid "Don't have an account? <0>Sign up</0>"
 msgstr "Nuk ke llogari? <0>Regjistrohu</0>"
 
@@ -5687,10 +5679,6 @@ msgstr "Unë kërkohem të marr një kopje të këtij dokumenti"
 msgid "I am the owner of this document"
 msgstr "Unë jam pronari i këtij dokumenti"
 
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
-msgid "I understand that I am providing my credentials to a 3rd party service configured by this organisation"
-msgstr ""
-
 #: apps/remix/app/components/tables/admin-claims-table.tsx
 #: apps/remix/app/components/tables/admin-dashboard-users-table.tsx
 #: apps/remix/app/components/tables/admin-document-recipient-item-table.tsx
@@ -5905,15 +5893,10 @@ msgid "Invite"
 msgstr "Fto"
 
 #: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-msgid "Invite member"
-msgstr "Fto anëtarin"
-
-#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
 msgid "Invite Members"
 msgstr "Fto anëtarë"
 
 #: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-#: apps/remix/app/components/dialogs/team-member-create-dialog.tsx
 msgid "Invite organisation members"
 msgstr "Ftuesë anëtarët e organizatës"
 
@@ -6329,10 +6312,6 @@ msgstr ""
 msgid "Manage organisations"
 msgstr "Menaxhoni organizatat"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Manage passkeys"
-msgstr "Menaxho çelësat e aksesit"
-
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl._index.tsx
 msgid "Manage permissions and access controls"
 msgstr "Menaxhoni lejet dhe kontrollin e qasjes"
@@ -6368,14 +6347,6 @@ msgstr "Menaxho firmën e lidhjes direkte për këtë shabllon"
 msgid "Manage the groups assigned to this team."
 msgstr "Menaxhoni grupet e caktuara për këtë ekip."
 
-#: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings.members.tsx
-msgid "Manage the members of your team."
-msgstr "Menaxhoni anëtarët e ekipit tuaj."
-
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
-msgid "Manage the members or invite new members."
-msgstr "Menaxho anëtarët ose fto anëtarë të rinj."
-
 #: apps/remix/app/components/dialogs/folder-update-dialog.tsx
 msgid "Manage the settings for this folder."
 msgstr ""
@@ -6387,6 +6358,10 @@ msgstr "Menaxhoni ekipet në këtë organizatë."
 #: apps/remix/app/routes/_authenticated+/admin+/users._index.tsx
 msgid "Manage users"
 msgstr "Menaxho përdoruesit"
+
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "Manage users in OAuth"
+msgstr "Menaxho përdoruesit në OAuth"
 
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.email-domains.$id.tsx
 msgid "Manage your email domain settings."
@@ -6470,7 +6445,6 @@ msgstr ""
 msgid "Member"
 msgstr "Anëtar"
 
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
 msgid "Member actions"
 msgstr ""
@@ -6998,6 +6972,7 @@ msgstr ""
 msgid "Oops! Something went wrong."
 msgstr "Ups! Diçka shkoi keq."
 
+#: apps/remix/app/components/general/envelope-editor/envelope-editor-header.tsx
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl._index.tsx
 msgid "Open menu"
 msgstr ""
@@ -7244,7 +7219,6 @@ msgstr "Emri i çelësit të kalimit"
 msgid "Passkey Re-Authentication"
 msgstr "Ri-Autentifikimi me Çelës të Qasjes"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
 #: apps/remix/app/routes/_authenticated+/settings+/security.passkeys.tsx
 msgid "Passkeys"
 msgstr "Çelësat e kalimit"
@@ -7317,12 +7291,15 @@ msgstr ""
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains.$id.tsx
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
 #: packages/lib/constants/document.ts
 #: packages/ui/components/document/document-read-only-fields.tsx
 #: packages/ui/components/document/envelope-recipient-field-tooltip.tsx
 msgid "Pending"
 msgstr "Në pritje"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Pending - view expiry details"
+msgstr ""
 
 #: packages/email/templates/document-pending.tsx
 msgid "Pending Document"
@@ -7931,6 +7908,11 @@ msgstr ""
 msgid "Recipient failed to validate a 2FA token for the document"
 msgstr ""
 
+#: packages/ui/components/document/document-read-only-fields.tsx
+#: packages/ui/components/document/envelope-recipient-field-tooltip.tsx
+msgid "Recipient field details"
+msgstr ""
+
 #: packages/lib/utils/document-audit-logs.ts
 msgid "Recipient rejected the document"
 msgstr ""
@@ -8023,10 +8005,6 @@ msgstr ""
 msgid "Recovery code copied"
 msgstr "Kodi i rikuperimit është kopjuar"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Recovery codes"
-msgstr "Kodet e rikuperimit"
-
 #: packages/ui/primitives/signature-pad/signature-pad-color-picker.tsx
 msgid "Red"
 msgstr "E kuqe"
@@ -8044,6 +8022,10 @@ msgstr "URL i ridrejtimit"
 
 #: apps/remix/app/routes/_authenticated+/t.$teamUrl+/documents.$id.edit.tsx
 msgid "Redirecting"
+msgstr ""
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Redirecting to {organisationName}"
 msgstr ""
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
@@ -8080,6 +8062,10 @@ msgstr "Refuzo Dokumentin"
 #: packages/lib/server-only/pdf/render-certificate.ts
 msgid "Rejected"
 msgstr "Refuzuar"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Rejected - view rejection reason"
+msgstr ""
 
 #: packages/email/template-components/template-document-rejection-confirmed.tsx
 msgid "Rejection Confirmed"
@@ -8127,7 +8113,6 @@ msgstr "Kujtesë: Ju lutem {recipientActionVerb} dokumentin tuaj"
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-fields-page-renderer.tsx
 #: apps/remix/app/components/general/teams/team-email-dropdown.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/settings-public-profile-templates-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
@@ -8151,10 +8136,6 @@ msgstr ""
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.groups.$id.tsx
 msgid "Remove organisation group"
 msgstr "Fshij grupin e organizatës"
-
-#: apps/remix/app/components/tables/organisation-members-table.tsx
-msgid "Remove organisation member"
-msgstr "Fshij anëtarin e organizatës"
 
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
 msgid "Remove recipient"
@@ -8251,6 +8232,7 @@ msgstr "Ridërgo Emailin e Konfirmimit"
 #: apps/remix/app/components/dialogs/envelope-redistribute-dialog.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-header.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
+#: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
 msgid "Resend Document"
 msgstr ""
 
@@ -8341,7 +8323,6 @@ msgid "Retry"
 msgstr "Provoni përsëri"
 
 #: apps/remix/app/components/general/document-signing/document-signing-page-view-v2.tsx
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 #: apps/remix/app/routes/_unauthenticated+/organisation.decline.$token.tsx
 #: apps/remix/app/routes/_unauthenticated+/organisation.invite.$token.tsx
 #: apps/remix/app/routes/_unauthenticated+/team.verify.email.$token.tsx
@@ -8757,6 +8738,7 @@ msgstr ""
 
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-fields-page.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-preview-page.tsx
+#: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
 msgid "Selected Recipient"
 msgstr ""
 
@@ -8795,6 +8777,7 @@ msgstr "Dërgo dokumentin"
 
 #: apps/remix/app/components/dialogs/envelope-distribute-dialog.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-header.tsx
+#: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
 #: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
 #: packages/ui/primitives/document-flow/send-document-action-dialog.tsx
 msgid "Send Document"
@@ -9044,6 +9027,14 @@ msgstr "Regjistrohuni me OIDC"
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
 msgid "Sign with Sign8 ({signatureLevel})"
+msgstr ""
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Sign-in failed. Please try again."
+msgstr ""
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Sign-in was cancelled. Please try again."
 msgstr ""
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
@@ -10658,6 +10649,14 @@ msgstr "Ky token është i pavlefshëm ose ka skaduar. Ju lutem kontaktoni ekipi
 msgid "This URL is already in use."
 msgstr "Kjo URL është tashmë në përdorim."
 
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "This user already has a pending invitation."
+msgstr ""
+
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "This user is already a member of this organisation"
+msgstr ""
+
 #: packages/ui/components/document/document-email-checkboxes.tsx
 msgid "This will be sent to all recipients if a pending document has been deleted."
 msgstr "Kjo do t'u dërgohet të gjithë marrësve nëse një dokument në pritje është fshirë."
@@ -10799,10 +10798,14 @@ msgstr "Për të konfirmuar, ju lutem shkruani arsyen"
 msgid "To enable two-factor authentication, scan the following QR code using your authenticator app."
 msgstr "Për të aktivizuar autentifikimin me dy faktorë, skanoni kodin QR të mëposhtëm duke përdorur aplikacionin tuaj të autentifikimit."
 
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 #: apps/remix/app/routes/_unauthenticated+/unverified-account.tsx
 msgid "To gain access to your account, please confirm your email address by clicking on the confirmation link from your inbox."
 msgstr "Për të fituar qasje në llogarinë tuaj, ju lutemi konfirmoni adresën tuaj të email-it duke klikuar mbi lidhjen e konfirmimit nga kutia juaj postare."
+
+#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
+#: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings.members.tsx
+msgid "To invite or manage members, use the client assignment interface in OAuth."
+msgstr "Për të ftuar ose menaxhuar anëtarët, përdorni ndërfaqen e caktimit të klientëve në OAuth."
 
 #. placeholder {0}: recipient.email
 #: apps/remix/app/components/general/document-signing/document-signing-auth-account.tsx
@@ -10960,14 +10963,6 @@ msgstr ""
 #: apps/remix/app/components/dialogs/ai-features-enable-dialog.tsx
 msgid "Turn on AI detection to automatically find recipients and fields in your documents. AI providers do not retain your data for training."
 msgstr ""
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Two factor authentication"
-msgstr "Autentifikimi dy faktorësh"
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Two factor authentication recovery codes are used to access your account in the event that you lose access to your authenticator app."
-msgstr "Kodet e rikuperimit të autentifikimit me dy faktorë përdoren për të hyrë në llogarinë tuaj në rast se humbisni aksesin në aplikacionin tuaj të autentifikimit."
 
 #: apps/remix/app/routes/_internal+/[__htmltopdf]+/certificate.tsx
 #: packages/lib/server-only/pdf/generate-certificate-pdf.ts
@@ -11245,7 +11240,6 @@ msgid "Update Recipient"
 msgstr "Përditëso marrësin"
 
 #: apps/remix/app/components/dialogs/admin-organisation-member-update-dialog.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/organisations.$id.tsx
@@ -11368,6 +11362,7 @@ msgid "Upload failed"
 msgstr ""
 
 #: apps/remix/app/components/general/envelope/envelope-drop-zone-wrapper.tsx
+#: apps/remix/app/components/general/envelope/envelope-drop-zone-wrapper.tsx
 msgid "Upload PDF files"
 msgstr ""
 
@@ -11419,12 +11414,10 @@ msgid "Use"
 msgstr "Përdorim"
 
 #: apps/remix/app/components/forms/2fa/disable-authenticator-app-dialog.tsx
-#: apps/remix/app/components/forms/signin.tsx
 msgid "Use Authenticator"
 msgstr "Përdor Autentikuesin"
 
 #: apps/remix/app/components/forms/2fa/disable-authenticator-app-dialog.tsx
-#: apps/remix/app/components/forms/signin.tsx
 msgid "Use Backup Code"
 msgstr "Përdor Kodin e Rezervës"
 
@@ -13025,6 +13018,10 @@ msgstr ""
 msgid "You're an admin. You can enable AI features for this team right away. Everyone on the team will see AI detection once enabled."
 msgstr ""
 
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "You're signed in with an account that isn't a member of {organisationName}. Sign out of SIGN8 and try again with a different account."
+msgstr ""
+
 #: apps/remix/app/components/dialogs/ai-field-detection-dialog.tsx
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
 msgid "You've made too many detection requests. Please wait a minute before trying again."
@@ -13385,11 +13382,3 @@ msgstr ""
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.sso.tsx
 msgid "your-domain.com another-domain.com"
 msgstr ""
-
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
-msgid "To invite or manage members, use the client assignment interface in OAuth."
-msgstr "Për të ftuar ose menaxhuar anëtarët, përdorni ndërfaqen e caktimit të klientëve në OAuth."
-
-#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-msgid "Manage users in OAuth"
-msgstr "Menaxho përdoruesit në OAuth"

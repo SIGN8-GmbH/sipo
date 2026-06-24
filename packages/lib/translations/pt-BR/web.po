@@ -1148,8 +1148,6 @@ msgstr "Ação"
 #: apps/remix/app/components/tables/organisation-groups-table.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
@@ -1168,7 +1166,6 @@ msgstr "Ações"
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains.$id.tsx
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
 #: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings._index.tsx
 msgid "Active"
 msgstr "Ativo"
@@ -1221,14 +1218,6 @@ msgstr "Adicione todos os campos relevantes para cada destinatário."
 #: apps/remix/app/components/general/template/template-edit-form.tsx
 msgid "Add all relevant placeholders for each recipient."
 msgstr "Adicione todos os espaços reservados relevantes para cada destinatário."
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Add an authenticator to serve as a secondary authentication method for signing documents."
-msgstr "Adicione um autenticador para servir como um método de autenticação secundário para assinar documentos."
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Add an authenticator to serve as a secondary authentication method when signing in, or when signing documents."
-msgstr "Adicione um autenticador para servir como um método de autenticação secundário ao fazer login ou ao assinar documentos."
 
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-settings-dialog.tsx
 #: packages/ui/primitives/document-flow/add-settings.tsx
@@ -1578,10 +1567,6 @@ msgstr "Tipos de Assinatura Permitidos"
 #: apps/remix/app/components/tables/admin-claims-table.tsx
 msgid "Allowed teams"
 msgstr "Equipes permitidas"
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Allows authenticating using biometrics, password managers, hardware keys, etc."
-msgstr "Permite autenticação usando biometria, gerenciadores de senhas, chaves de hardware, etc."
 
 #: apps/remix/app/components/dialogs/ai-field-detection-dialog.tsx
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
@@ -2692,6 +2677,10 @@ msgstr "Segredo do Cliente é obrigatório"
 msgid "Close"
 msgstr "Fechar"
 
+#: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
+msgid "Close menu"
+msgstr ""
+
 #: apps/remix/app/components/embed/authoring/configure-document-advanced-settings.tsx
 msgid "Communication"
 msgstr "Comunicação"
@@ -2820,7 +2809,6 @@ msgid "Configure Template"
 msgstr "Configurar Modelo"
 
 #. placeholder {0}: parseMessageDescriptor( _, FRIENDLY_FIELD_TYPE[currentField.type], )
-#. placeholder {0}: parseMessageDescriptor( _, FRIENDLY_FIELD_TYPE[currentField.type], )
 #: apps/remix/app/components/embed/authoring/field-advanced-settings-drawer.tsx
 #: packages/ui/primitives/document-flow/add-fields.tsx
 #: packages/ui/primitives/template-flow/add-template-fields.tsx
@@ -2872,7 +2860,6 @@ msgid "Confirm Email"
 msgstr ""
 
 #: apps/remix/app/components/forms/send-confirmation-email.tsx
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 msgid "Confirmation email sent"
 msgstr "E-mail de confirmação enviado"
 
@@ -3020,6 +3007,10 @@ msgstr "Copiar link compartilhável"
 #: apps/remix/app/components/dialogs/template-direct-link-dialog.tsx
 msgid "Copy Shareable Link"
 msgstr "Copiar Link Compartilhável"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Copy signing link"
+msgstr ""
 
 #: apps/remix/app/components/general/document/document-page-view-recipients.tsx
 #: apps/remix/app/components/general/document/document-recipient-link-copy-dialog.tsx
@@ -3845,6 +3836,7 @@ msgctxt "Audit log format"
 msgid "Document access auth updated"
 msgstr "Autenticação de acesso ao documento atualizada"
 
+#: apps/remix/app/components/general/document/document-page-view-dropdown.tsx
 #: apps/remix/app/components/tables/documents-table-action-dropdown.tsx
 msgid "Document actions"
 msgstr ""
@@ -5682,10 +5674,6 @@ msgstr "Sou obrigado a receber uma cópia deste documento"
 msgid "I am the owner of this document"
 msgstr "Eu sou o proprietário deste documento"
 
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
-msgid "I understand that I am providing my credentials to a 3rd party service configured by this organisation"
-msgstr "Entendo que estou fornecendo minhas credenciais a um serviço de terceiros configurado por esta organização"
-
 #: apps/remix/app/components/tables/admin-claims-table.tsx
 #: apps/remix/app/components/tables/admin-dashboard-users-table.tsx
 #: apps/remix/app/components/tables/admin-document-recipient-item-table.tsx
@@ -5900,15 +5888,10 @@ msgid "Invite"
 msgstr "Convidar"
 
 #: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-msgid "Invite member"
-msgstr "Convidar membro"
-
-#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
 msgid "Invite Members"
 msgstr "Convidar Membros"
 
 #: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-#: apps/remix/app/components/dialogs/team-member-create-dialog.tsx
 msgid "Invite organisation members"
 msgstr "Convidar membros da organização"
 
@@ -6324,10 +6307,6 @@ msgstr ""
 msgid "Manage organisations"
 msgstr "Gerenciar organizações"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Manage passkeys"
-msgstr "Gerenciar passkeys"
-
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl._index.tsx
 msgid "Manage permissions and access controls"
 msgstr "Gerenciar permissões e controles de acesso"
@@ -6363,14 +6342,6 @@ msgstr "Gerencie a assinatura de link direto para este modelo"
 msgid "Manage the groups assigned to this team."
 msgstr "Gerencie os grupos atribuídos a esta equipe."
 
-#: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings.members.tsx
-msgid "Manage the members of your team."
-msgstr "Gerencie os membros da sua equipe."
-
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
-msgid "Manage the members or invite new members."
-msgstr "Gerencie os membros ou convide novos membros."
-
 #: apps/remix/app/components/dialogs/folder-update-dialog.tsx
 msgid "Manage the settings for this folder."
 msgstr "Gerencie as configurações para esta pasta."
@@ -6382,6 +6353,10 @@ msgstr "Gerencie as equipes nesta organização."
 #: apps/remix/app/routes/_authenticated+/admin+/users._index.tsx
 msgid "Manage users"
 msgstr "Gerenciar usuários"
+
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "Manage users in OAuth"
+msgstr "Gerenciar usuários no OAuth"
 
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.email-domains.$id.tsx
 msgid "Manage your email domain settings."
@@ -6465,7 +6440,6 @@ msgstr "Número máximo de arquivos enviados por envelope permitido"
 msgid "Member"
 msgstr "Membro"
 
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
 msgid "Member actions"
 msgstr ""
@@ -6993,6 +6967,7 @@ msgstr ""
 msgid "Oops! Something went wrong."
 msgstr "Ops! Algo deu errado."
 
+#: apps/remix/app/components/general/envelope-editor/envelope-editor-header.tsx
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl._index.tsx
 msgid "Open menu"
 msgstr ""
@@ -7239,7 +7214,6 @@ msgstr "Nome da Passkey"
 msgid "Passkey Re-Authentication"
 msgstr "Reautenticação por Passkey"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
 #: apps/remix/app/routes/_authenticated+/settings+/security.passkeys.tsx
 msgid "Passkeys"
 msgstr "Passkeys"
@@ -7312,12 +7286,15 @@ msgstr "Documento PDF"
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains.$id.tsx
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
 #: packages/lib/constants/document.ts
 #: packages/ui/components/document/document-read-only-fields.tsx
 #: packages/ui/components/document/envelope-recipient-field-tooltip.tsx
 msgid "Pending"
 msgstr "Pendente"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Pending - view expiry details"
+msgstr ""
 
 #: packages/email/templates/document-pending.tsx
 msgid "Pending Document"
@@ -7926,6 +7903,11 @@ msgstr ""
 msgid "Recipient failed to validate a 2FA token for the document"
 msgstr ""
 
+#: packages/ui/components/document/document-read-only-fields.tsx
+#: packages/ui/components/document/envelope-recipient-field-tooltip.tsx
+msgid "Recipient field details"
+msgstr ""
+
 #: packages/lib/utils/document-audit-logs.ts
 msgid "Recipient rejected the document"
 msgstr ""
@@ -8018,10 +8000,6 @@ msgstr "Valor do Registro"
 msgid "Recovery code copied"
 msgstr "Código de recuperação copiado"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Recovery codes"
-msgstr "Códigos de recuperação"
-
 #: packages/ui/primitives/signature-pad/signature-pad-color-picker.tsx
 msgid "Red"
 msgstr "Vermelho"
@@ -8040,6 +8018,10 @@ msgstr "URL de Redirecionamento"
 #: apps/remix/app/routes/_authenticated+/t.$teamUrl+/documents.$id.edit.tsx
 msgid "Redirecting"
 msgstr "Redirecionando"
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Redirecting to {organisationName}"
+msgstr ""
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
 msgid "Redirecting to Sign8..."
@@ -8075,6 +8057,10 @@ msgstr "Rejeitar Documento"
 #: packages/lib/server-only/pdf/render-certificate.ts
 msgid "Rejected"
 msgstr "Rejeitado"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Rejected - view rejection reason"
+msgstr ""
 
 #: packages/email/template-components/template-document-rejection-confirmed.tsx
 msgid "Rejection Confirmed"
@@ -8122,7 +8108,6 @@ msgstr "Lembrete: Por favor {recipientActionVerb} seu documento"
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-fields-page-renderer.tsx
 #: apps/remix/app/components/general/teams/team-email-dropdown.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/settings-public-profile-templates-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
@@ -8146,10 +8131,6 @@ msgstr ""
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.groups.$id.tsx
 msgid "Remove organisation group"
 msgstr "Remover grupo da organização"
-
-#: apps/remix/app/components/tables/organisation-members-table.tsx
-msgid "Remove organisation member"
-msgstr "Remover membro da organização"
 
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
 msgid "Remove recipient"
@@ -8337,7 +8318,6 @@ msgid "Retry"
 msgstr "Tentar novamente"
 
 #: apps/remix/app/components/general/document-signing/document-signing-page-view-v2.tsx
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 #: apps/remix/app/routes/_unauthenticated+/organisation.decline.$token.tsx
 #: apps/remix/app/routes/_unauthenticated+/organisation.invite.$token.tsx
 #: apps/remix/app/routes/_unauthenticated+/team.verify.email.$token.tsx
@@ -9042,6 +9022,14 @@ msgstr "Inscrever-se com OIDC"
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
 msgid "Sign with Sign8 ({signatureLevel})"
+msgstr ""
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Sign-in failed. Please try again."
+msgstr ""
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Sign-in was cancelled. Please try again."
 msgstr ""
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
@@ -10656,6 +10644,14 @@ msgstr "Este token é inválido ou expirou. Entre em contato com sua equipe para
 msgid "This URL is already in use."
 msgstr "Esta URL já está em uso."
 
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "This user already has a pending invitation."
+msgstr ""
+
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "This user is already a member of this organisation"
+msgstr ""
+
 #: packages/ui/components/document/document-email-checkboxes.tsx
 msgid "This will be sent to all recipients if a pending document has been deleted."
 msgstr "Isso será enviado a todos os destinatários se um documento pendente tiver sido excluído."
@@ -10797,10 +10793,14 @@ msgstr "Para confirmar, insira o motivo"
 msgid "To enable two-factor authentication, scan the following QR code using your authenticator app."
 msgstr "Para ativar a autenticação de dois fatores, escaneie o seguinte código QR usando seu aplicativo autenticador."
 
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 #: apps/remix/app/routes/_unauthenticated+/unverified-account.tsx
 msgid "To gain access to your account, please confirm your email address by clicking on the confirmation link from your inbox."
 msgstr "Para obter acesso à sua conta, confirme seu endereço de e-mail clicando no link de confirmação em sua caixa de entrada."
+
+#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
+#: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings.members.tsx
+msgid "To invite or manage members, use the client assignment interface in OAuth."
+msgstr "Para convidar ou gerenciar membros, use a interface de atribuição de clientes no OAuth."
 
 #. placeholder {0}: recipient.email
 #: apps/remix/app/components/general/document-signing/document-signing-auth-account.tsx
@@ -10958,14 +10958,6 @@ msgstr "Tente novamente"
 #: apps/remix/app/components/dialogs/ai-features-enable-dialog.tsx
 msgid "Turn on AI detection to automatically find recipients and fields in your documents. AI providers do not retain your data for training."
 msgstr ""
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Two factor authentication"
-msgstr "Autenticação de dois fatores"
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Two factor authentication recovery codes are used to access your account in the event that you lose access to your authenticator app."
-msgstr "Os códigos de recuperação da autenticação de dois fatores são usados para acessar sua conta caso você perca o acesso ao seu aplicativo autenticador."
 
 #: apps/remix/app/routes/_internal+/[__htmltopdf]+/certificate.tsx
 #: packages/lib/server-only/pdf/generate-certificate-pdf.ts
@@ -11243,7 +11235,6 @@ msgid "Update Recipient"
 msgstr "Atualizar Destinatário"
 
 #: apps/remix/app/components/dialogs/admin-organisation-member-update-dialog.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/organisations.$id.tsx
@@ -11365,6 +11356,7 @@ msgstr "Envie documentos e adicione destinatários"
 msgid "Upload failed"
 msgstr "Falha no envio"
 
+#: apps/remix/app/components/general/envelope/envelope-drop-zone-wrapper.tsx
 #: apps/remix/app/components/general/envelope/envelope-drop-zone-wrapper.tsx
 msgid "Upload PDF files"
 msgstr ""
@@ -13021,6 +13013,10 @@ msgstr "Você receberá uma cópia por e-mail do documento assinado assim que to
 msgid "You're an admin. You can enable AI features for this team right away. Everyone on the team will see AI detection once enabled."
 msgstr ""
 
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "You're signed in with an account that isn't a member of {organisationName}. Sign out of SIGN8 and try again with a different account."
+msgstr ""
+
 #: apps/remix/app/components/dialogs/ai-field-detection-dialog.tsx
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
 msgid "You've made too many detection requests. Please wait a minute before trying again."
@@ -13381,11 +13377,3 @@ msgstr "Seu código de verificação:"
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.sso.tsx
 msgid "your-domain.com another-domain.com"
 msgstr "seu-dominio.com outro-dominio.com"
-
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
-msgid "To invite or manage members, use the client assignment interface in OAuth."
-msgstr "Para convidar ou gerenciar membros, use a interface de atribuição de clientes no OAuth."
-
-#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-msgid "Manage users in OAuth"
-msgstr "Gerenciar usuários no OAuth"

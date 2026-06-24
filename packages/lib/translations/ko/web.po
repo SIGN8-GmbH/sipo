@@ -1153,8 +1153,6 @@ msgstr "동작"
 #: apps/remix/app/components/tables/organisation-groups-table.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
@@ -1173,7 +1171,6 @@ msgstr "동작"
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains.$id.tsx
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
 #: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings._index.tsx
 msgid "Active"
 msgstr "활성"
@@ -1226,14 +1223,6 @@ msgstr "각 수신자에게 필요한 모든 필드를 추가하세요."
 #: apps/remix/app/components/general/template/template-edit-form.tsx
 msgid "Add all relevant placeholders for each recipient."
 msgstr "각 수신자에게 필요한 모든 플레이스홀더를 추가하세요."
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Add an authenticator to serve as a secondary authentication method for signing documents."
-msgstr "문서 서명을 위한 2차 인증 수단으로 사용될 인증 수단을 추가합니다."
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Add an authenticator to serve as a secondary authentication method when signing in, or when signing documents."
-msgstr "로그인하거나 문서에 서명할 때 사용할 2차 인증 수단을 추가합니다."
 
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-settings-dialog.tsx
 #: packages/ui/primitives/document-flow/add-settings.tsx
@@ -1583,10 +1572,6 @@ msgstr "허용되는 서명 유형"
 #: apps/remix/app/components/tables/admin-claims-table.tsx
 msgid "Allowed teams"
 msgstr "허용된 팀"
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Allows authenticating using biometrics, password managers, hardware keys, etc."
-msgstr "생체 인증, 비밀번호 관리자, 하드웨어 키 등을 사용해 인증할 수 있습니다."
 
 #: apps/remix/app/components/dialogs/ai-field-detection-dialog.tsx
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
@@ -2697,6 +2682,10 @@ msgstr "클라이언트 시크릿은 필수입니다."
 msgid "Close"
 msgstr "닫기"
 
+#: apps/remix/app/components/general/envelope-editor/envelope-editor.tsx
+msgid "Close menu"
+msgstr ""
+
 #: apps/remix/app/components/embed/authoring/configure-document-advanced-settings.tsx
 msgid "Communication"
 msgstr "커뮤니케이션"
@@ -2825,7 +2814,6 @@ msgid "Configure Template"
 msgstr "템플릿 구성"
 
 #. placeholder {0}: parseMessageDescriptor( _, FRIENDLY_FIELD_TYPE[currentField.type], )
-#. placeholder {0}: parseMessageDescriptor( _, FRIENDLY_FIELD_TYPE[currentField.type], )
 #: apps/remix/app/components/embed/authoring/field-advanced-settings-drawer.tsx
 #: packages/ui/primitives/document-flow/add-fields.tsx
 #: packages/ui/primitives/template-flow/add-template-fields.tsx
@@ -2877,7 +2865,6 @@ msgid "Confirm Email"
 msgstr ""
 
 #: apps/remix/app/components/forms/send-confirmation-email.tsx
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 msgid "Confirmation email sent"
 msgstr "확인 이메일이 전송되었습니다"
 
@@ -3025,6 +3012,10 @@ msgstr "공유 가능한 링크 복사"
 #: apps/remix/app/components/dialogs/template-direct-link-dialog.tsx
 msgid "Copy Shareable Link"
 msgstr "공유 가능한 링크 복사"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Copy signing link"
+msgstr ""
 
 #: apps/remix/app/components/general/document/document-page-view-recipients.tsx
 #: apps/remix/app/components/general/document/document-recipient-link-copy-dialog.tsx
@@ -3850,6 +3841,7 @@ msgctxt "Audit log format"
 msgid "Document access auth updated"
 msgstr "문서 접근 인증이 업데이트되었습니다."
 
+#: apps/remix/app/components/general/document/document-page-view-dropdown.tsx
 #: apps/remix/app/components/tables/documents-table-action-dropdown.tsx
 msgid "Document actions"
 msgstr ""
@@ -5687,10 +5679,6 @@ msgstr "저는 이 문서의 사본을 받아야 합니다."
 msgid "I am the owner of this document"
 msgstr "이 문서의 소유자입니다"
 
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
-msgid "I understand that I am providing my credentials to a 3rd party service configured by this organisation"
-msgstr "이 조직에서 구성한 제3자 서비스에 내 자격 증명을 제공하는 것임을 이해합니다"
-
 #: apps/remix/app/components/tables/admin-claims-table.tsx
 #: apps/remix/app/components/tables/admin-dashboard-users-table.tsx
 #: apps/remix/app/components/tables/admin-document-recipient-item-table.tsx
@@ -5905,15 +5893,10 @@ msgid "Invite"
 msgstr "초대"
 
 #: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-msgid "Invite member"
-msgstr "구성원 초대"
-
-#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
 msgid "Invite Members"
 msgstr "구성원 초대"
 
 #: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-#: apps/remix/app/components/dialogs/team-member-create-dialog.tsx
 msgid "Invite organisation members"
 msgstr "조직 구성원 초대"
 
@@ -6329,10 +6312,6 @@ msgstr "조직 관리"
 msgid "Manage organisations"
 msgstr "조직 관리"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Manage passkeys"
-msgstr "패스키 관리"
-
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl._index.tsx
 msgid "Manage permissions and access controls"
 msgstr "권한 및 접근 제어 관리"
@@ -6368,14 +6347,6 @@ msgstr "이 템플릿의 직접 링크 서명을 관리합니다"
 msgid "Manage the groups assigned to this team."
 msgstr "이 팀에 할당된 그룹을 관리합니다."
 
-#: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings.members.tsx
-msgid "Manage the members of your team."
-msgstr "팀 구성원을 관리합니다."
-
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
-msgid "Manage the members or invite new members."
-msgstr "구성원을 관리하거나 새 구성원을 초대하세요."
-
 #: apps/remix/app/components/dialogs/folder-update-dialog.tsx
 msgid "Manage the settings for this folder."
 msgstr "이 폴더에 대한 설정을 관리합니다."
@@ -6387,6 +6358,10 @@ msgstr "조직의 팀을 관리합니다."
 #: apps/remix/app/routes/_authenticated+/admin+/users._index.tsx
 msgid "Manage users"
 msgstr "사용자 관리"
+
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "Manage users in OAuth"
+msgstr "OAuth에서 사용자 관리"
 
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.email-domains.$id.tsx
 msgid "Manage your email domain settings."
@@ -6470,7 +6445,6 @@ msgstr "봉투당 허용되는 최대 업로드 파일 수"
 msgid "Member"
 msgstr "구성원"
 
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
 msgid "Member actions"
 msgstr ""
@@ -6998,6 +6972,7 @@ msgstr ""
 msgid "Oops! Something went wrong."
 msgstr "문제가 발생했습니다."
 
+#: apps/remix/app/components/general/envelope-editor/envelope-editor-header.tsx
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl._index.tsx
 msgid "Open menu"
 msgstr "메뉴 열기"
@@ -7244,7 +7219,6 @@ msgstr "패스키 이름"
 msgid "Passkey Re-Authentication"
 msgstr "패스키 재인증"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
 #: apps/remix/app/routes/_authenticated+/settings+/security.passkeys.tsx
 msgid "Passkeys"
 msgstr "패스키"
@@ -7317,12 +7291,15 @@ msgstr "PDF 문서"
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains._index.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/email-domains.$id.tsx
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
 #: packages/lib/constants/document.ts
 #: packages/ui/components/document/document-read-only-fields.tsx
 #: packages/ui/components/document/envelope-recipient-field-tooltip.tsx
 msgid "Pending"
 msgstr "보류 중"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Pending - view expiry details"
+msgstr ""
 
 #: packages/email/templates/document-pending.tsx
 msgid "Pending Document"
@@ -7931,6 +7908,11 @@ msgstr ""
 msgid "Recipient failed to validate a 2FA token for the document"
 msgstr ""
 
+#: packages/ui/components/document/document-read-only-fields.tsx
+#: packages/ui/components/document/envelope-recipient-field-tooltip.tsx
+msgid "Recipient field details"
+msgstr ""
+
 #: packages/lib/utils/document-audit-logs.ts
 msgid "Recipient rejected the document"
 msgstr ""
@@ -8023,10 +8005,6 @@ msgstr "레코드 값"
 msgid "Recovery code copied"
 msgstr "복구 코드가 복사되었습니다"
 
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Recovery codes"
-msgstr "복구 코드"
-
 #: packages/ui/primitives/signature-pad/signature-pad-color-picker.tsx
 msgid "Red"
 msgstr "빨강"
@@ -8045,6 +8023,10 @@ msgstr "리디렉션 URL"
 #: apps/remix/app/routes/_authenticated+/t.$teamUrl+/documents.$id.edit.tsx
 msgid "Redirecting"
 msgstr "리디렉션 중"
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Redirecting to {organisationName}"
+msgstr ""
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
 msgid "Redirecting to Sign8..."
@@ -8080,6 +8062,10 @@ msgstr "문서 거부"
 #: packages/lib/server-only/pdf/render-certificate.ts
 msgid "Rejected"
 msgstr "거부됨"
+
+#: apps/remix/app/components/general/document/document-page-view-recipients.tsx
+msgid "Rejected - view rejection reason"
+msgstr ""
 
 #: packages/email/template-components/template-document-rejection-confirmed.tsx
 msgid "Rejection Confirmed"
@@ -8127,7 +8113,6 @@ msgstr "알림: 귀하의 문서를 {recipientActionVerb}해 주세요."
 #: apps/remix/app/components/general/envelope-editor/envelope-editor-fields-page-renderer.tsx
 #: apps/remix/app/components/general/teams/team-email-dropdown.tsx
 #: apps/remix/app/components/tables/organisation-member-invites-table.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/settings-public-profile-templates-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
@@ -8151,10 +8136,6 @@ msgstr ""
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.groups.$id.tsx
 msgid "Remove organisation group"
 msgstr "조직 그룹 제거"
-
-#: apps/remix/app/components/tables/organisation-members-table.tsx
-msgid "Remove organisation member"
-msgstr "조직 구성원 제거"
 
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
 msgid "Remove recipient"
@@ -8342,7 +8323,6 @@ msgid "Retry"
 msgstr "재시도"
 
 #: apps/remix/app/components/general/document-signing/document-signing-page-view-v2.tsx
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 #: apps/remix/app/routes/_unauthenticated+/organisation.decline.$token.tsx
 #: apps/remix/app/routes/_unauthenticated+/organisation.invite.$token.tsx
 #: apps/remix/app/routes/_unauthenticated+/team.verify.email.$token.tsx
@@ -9047,6 +9027,14 @@ msgstr "OIDC로 가입"
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
 msgid "Sign with Sign8 ({signatureLevel})"
+msgstr ""
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Sign-in failed. Please try again."
+msgstr ""
+
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "Sign-in was cancelled. Please try again."
 msgstr ""
 
 #: apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx
@@ -10661,6 +10649,14 @@ msgstr "이 토큰은 유효하지 않거나 만료되었습니다. 새 초대�
 msgid "This URL is already in use."
 msgstr "이 URL은 이미 사용 중입니다."
 
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "This user already has a pending invitation."
+msgstr ""
+
+#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
+msgid "This user is already a member of this organisation"
+msgstr ""
+
 #: packages/ui/components/document/document-email-checkboxes.tsx
 msgid "This will be sent to all recipients if a pending document has been deleted."
 msgstr "보류 중인 문서가 삭제되면 모든 수신자에게 이 메일이 전송됩니다."
@@ -10802,10 +10798,14 @@ msgstr "확인하려면 이유를 입력해 주세요"
 msgid "To enable two-factor authentication, scan the following QR code using your authenticator app."
 msgstr "2단계 인증을 활성화하려면, 인증 앱으로 아래 QR 코드를 스캔하세요."
 
-#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
 #: apps/remix/app/routes/_unauthenticated+/unverified-account.tsx
 msgid "To gain access to your account, please confirm your email address by clicking on the confirmation link from your inbox."
 msgstr "계정에 접근하려면 받은편지함의 확인 링크를 클릭해 이메일 주소를 확인해 주세요."
+
+#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
+#: apps/remix/app/routes/_authenticated+/t.$teamUrl+/settings.members.tsx
+msgid "To invite or manage members, use the client assignment interface in OAuth."
+msgstr "멤버를 초대하거나 관리하려면 OAuth의 클라이언트 할당 인터페이스를 사용하세요."
 
 #. placeholder {0}: recipient.email
 #: apps/remix/app/components/general/document-signing/document-signing-auth-account.tsx
@@ -10963,14 +10963,6 @@ msgstr "다시 시도"
 #: apps/remix/app/components/dialogs/ai-features-enable-dialog.tsx
 msgid "Turn on AI detection to automatically find recipients and fields in your documents. AI providers do not retain your data for training."
 msgstr "AI 감지를 켜서 문서에서 수신인과 필드를 자동으로 찾을 수 있습니다. AI 공급자는 학습을 위해 귀하의 데이터를 보관하지 않습니다."
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Two factor authentication"
-msgstr "2단계 인증"
-
-#: apps/remix/app/routes/_authenticated+/settings+/security._index.tsx
-msgid "Two factor authentication recovery codes are used to access your account in the event that you lose access to your authenticator app."
-msgstr "2단계 인증 복구 코드는 인증 앱에 대한 접근 권한을 잃었을 때 계정에 접근하는 데 사용됩니다."
 
 #: apps/remix/app/routes/_internal+/[__htmltopdf]+/certificate.tsx
 #: packages/lib/server-only/pdf/generate-certificate-pdf.ts
@@ -11248,7 +11240,6 @@ msgid "Update Recipient"
 msgstr "수신자 업데이트"
 
 #: apps/remix/app/components/dialogs/admin-organisation-member-update-dialog.tsx
-#: apps/remix/app/components/tables/organisation-members-table.tsx
 #: apps/remix/app/components/tables/team-groups-table.tsx
 #: apps/remix/app/components/tables/team-members-table.tsx
 #: apps/remix/app/routes/_authenticated+/admin+/organisations.$id.tsx
@@ -11370,6 +11361,7 @@ msgstr "문서를 업로드하고 수신자를 추가하세요"
 msgid "Upload failed"
 msgstr "업로드 실패"
 
+#: apps/remix/app/components/general/envelope/envelope-drop-zone-wrapper.tsx
 #: apps/remix/app/components/general/envelope/envelope-drop-zone-wrapper.tsx
 msgid "Upload PDF files"
 msgstr ""
@@ -13026,6 +13018,10 @@ msgstr "모두 서명하면 서명된 문서의 사본이 이메일로 전송됩
 msgid "You're an admin. You can enable AI features for this team right away. Everyone on the team will see AI detection once enabled."
 msgstr "관리자이므로 지금 바로 이 팀에 대해 AI 기능을 활성화할 수 있습니다. 활성화되면 팀의 모든 구성원이 AI 감지를 사용할 수 있습니다."
 
+#: apps/remix/app/routes/_unauthenticated+/o.$orgUrl.signin.tsx
+msgid "You're signed in with an account that isn't a member of {organisationName}. Sign out of SIGN8 and try again with a different account."
+msgstr ""
+
 #: apps/remix/app/components/dialogs/ai-field-detection-dialog.tsx
 #: apps/remix/app/components/dialogs/ai-recipient-detection-dialog.tsx
 msgid "You've made too many detection requests. Please wait a minute before trying again."
@@ -13386,11 +13382,3 @@ msgstr "인증 코드:"
 #: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.sso.tsx
 msgid "your-domain.com another-domain.com"
 msgstr "your-domain.com another-domain.com"
-
-#: apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.members.tsx
-msgid "To invite or manage members, use the client assignment interface in OAuth."
-msgstr "멤버를 초대하거나 관리하려면 OAuth의 클라이언트 할당 인터페이스를 사용하세요."
-
-#: apps/remix/app/components/dialogs/organisation-member-invite-dialog.tsx
-msgid "Manage users in OAuth"
-msgstr "OAuth에서 사용자 관리"

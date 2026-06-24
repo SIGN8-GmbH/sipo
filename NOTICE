@@ -1,0 +1,10 @@
+SIPO is based on Documenso (https://github.com/documenso/documenso)
+Original software Copyright (c) 2023 Documenso, Inc.
+Licensed under the GNU Affero General Public License v3 (AGPL-3.0).
+
+This software has been modified by the SIPO development team.
+Modifications include: Sign8 QES/AES/SES signing integration,
+PAdES multi-signature with pre-allocated widgets (DocMDP P=2 compliant),
+PAdES-B-T/B-LT DSS with OCSP responses, custom signing workflows,
+UI rebranding, and enterprise features.
+Date of first modification: 2024.

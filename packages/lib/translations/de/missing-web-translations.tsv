@@ -1,0 +1,101 @@
+	A password is currently configured. Enter a new one to change it.
+apps/remix/app/components/dialogs/webhook-create-dialog.tsx; apps/remix/app/components/dialogs/webhook-edit-dialog.tsx	A secret that will be sent to your URL so you can verify that the request has been sent by SIGN8.
+	A test email has been sent to {testEmail}.
+	Advanced Electronic Signature (AES) Required
+packages/ui/components/recipient/recipient-signature-level-select.tsx	Advanced Electronic Signature: Enhanced authentication with 2FA or passkey. Uniquely linked to the signatory and suitable for business contracts.
+	AES (Advanced)
+	An API key is currently configured. Enter a new one to change it.
+	An unknown error occurred.
+	API Key
+	API Key User
+	Applying Signature
+	Audit Log Details
+	Available Variables
+	Body
+apps/remix/app/routes/_unauthenticated+/articles.signature-disclosure.tsx	By proceeding to use the electronic signature service provided by SIGN8, you affirm that you have read and understood this disclosure. You agree to all terms and conditions related to the use of electronic signatures and electronic transactions as outlined herein.
+	Choose how to authenticate with your SMTP server.
+	Click a variable to insert it at the cursor position.
+	Completing Document
+apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.email-templates.tsx	Configure custom email templates for different notification types. You can use variables to personalize your emails.
+	Custom
+	Customize the emails sent from your organisation.
+	Default
+	Default Recipients
+	E-Mail Templates
+	Email Preview - {templateLabel}
+	Email Templates
+	Enable secure connection (recommended for port 465).
+	Enable Template
+	Example email sent
+	Example:
+	Failed to reset the template.
+	Failed to save the template. Please try again.
+	Failed to send email
+	Failed to send test email.
+	Failed to sign fields
+	Failed to sign with Sign8
+	From Address
+	From Name
+	Leave blank to keep current
+	Leave empty to use the default body.
+	Leave empty to use the default subject.
+	Plain Text
+	Please enter an email address to send the test email to.
+	Preview how your email will look with sample data.
+	QES (Qualified)
+	Read our documentation to get started with SIGN8.
+	Recipient email address
+	Recipients that will be automatically added to new documents.
+	Redirecting...
+	Reset failed
+	Reset to Default
+	Return to SIGN8 sign in page here
+	Save Settings
+	Select a template from the list to edit it.
+	Select recipients
+	Send a test email to verify your SMTP configuration.
+	Send Example
+	Send Test
+	SES (Simple)
+	Sign8 Authentication Failed
+	Sign8 Error
+apps/remix/app/components/dialogs/account-delete-dialog.tsx	SIGN8 will delete <0>all of your documents</0>, along with all of your completed documents, signatures, and all other resources belonging to your Account.
+	Signing as
+	Signing field {0} of {fieldsTotal}
+packages/ui/components/recipient/recipient-signature-level-select.tsx	Simple Electronic Signature: Basic drawn or typed signature without cryptographic verification. Suitable for internal documents and low-risk agreements.
+	SMTP Host
+	SMTP Port
+	SMTP settings updated
+	SMTP with API Key
+	SMTP with Username/Password
+	Subject:
+	Success!
+	Team \"{0}\" has been deleted on SIGN8
+	Template reset
+	Test Connection
+	Test email required
+	Test failed
+	Test successful
+	test@example.com
+apps/remix/app/routes/_unauthenticated+/articles.signature-disclosure.tsx	Thank you for using SIGN8 to perform your electronic document signing. The purpose of this disclosure is to inform you about the process, legality, and your rights regarding the use of electronic signatures on our platform. By opting to use an electronic signature, you are agreeing to the terms and conditions outlined below.
+	The display name for outgoing emails.
+	The example email has been sent to {recipientEmail}.
+	The sender email address.
+	The template has been reset to default.
+	The URL for SIGN8 to send webhook events to.
+	The username for API key authentication (usually \"apikey\").
+apps/remix/app/components/general/document/document-certificate-qr-view.tsx	This document is available in your SIGN8 account. You can view more details, recipients, and audit logs there.
+apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx	This document requires a qualified electronic signature. Click \"Complete\" to be redirected to Sign8 where you will authenticate with your qualified certificate.
+apps/remix/app/components/general/document-signing/document-signing-sign8-qes.tsx	This document requires an advanced electronic signature. Click \"Complete\" to be redirected to Sign8 where you will authenticate securely.
+apps/remix/app/components/dialogs/email-template-preview-dialog.tsx	This preview uses sample data. Actual emails will contain real recipient and document information.
+	Transport Type
+	Use TLS/SSL
+	Username
+	Verifying Signature
+	View JSON
+	Want to send slick signing links like this one? <0>Check out SIGN8</0>.
+apps/remix/app/routes/_authenticated+/o.$orgUrl.settings.email.tsx	We were unable to update your SMTP settings at this time, please try again later
+	When disabled, the default template will be used.
+apps/remix/app/routes/_profile+/p.$url.tsx	While waiting for them to do so you can create your own SIGN8 account and get started with document signing right away.
+	Your email template has been updated.
+	Your SMTP settings have been updated

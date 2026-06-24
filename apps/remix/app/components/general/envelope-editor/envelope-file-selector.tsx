@@ -1,0 +1,91 @@
+import { Plural } from '@lingui/react/macro';
+
+import { useCurrentEnvelopeRender } from '@documenso/lib/client-only/providers/envelope-render-provider';
+import { cn } from '@documenso/ui/lib/utils';
+
+type EnvelopeItemSelectorProps = {
+  number: number;
+  primaryText: React.ReactNode;
+  secondaryText: React.ReactNode;
+  isSelected: boolean;
+  buttonProps: React.ButtonHTMLAttributes<HTMLButtonElement>;
+};
+
+export const EnvelopeItemSelector = ({
+  number,
+  primaryText,
+  secondaryText,
+  isSelected,
+  buttonProps,
+}: EnvelopeItemSelectorProps) => {
+  return (
+    <button
+      title={typeof primaryText === 'string' ? primaryText : undefined}
+      className={`flex h-fit max-w-72 flex-shrink-0 cursor-pointer items-center space-x-3 rounded-lg border px-4 py-3 transition-colors ${
+        isSelected
+          ? 'border-teal-200 bg-teal-50 text-teal-900 dark:border-teal-400/30 dark:bg-teal-400/10 dark:text-teal-400'
+          : 'border-border bg-muted/50 hover:bg-muted/70'
+      }`}
+      {...buttonProps}
+    >
+      <div
+        className={`flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full text-xs font-medium ${
+          isSelected ? 'bg-teal-100 text-teal-800' : 'bg-gray-200 text-gray-600'
+        }`}
+      >
+        {number}
+      </div>
+      <div className="min-w-0 text-left">
+        <div className="truncate text-sm font-medium">{primaryText}</div>
+        <div className="text-xs text-muted-foreground">{secondaryText}</div>
+      </div>
+      <div
+        className={cn('h-2 w-2 flex-shrink-0 rounded-full', {
+          'bg-teal-500': isSelected,
+        })}
+      ></div>
+    </button>
+  );
+};
+
+type EnvelopeRendererFileSelectorProps = {
+  fields: { envelopeItemId: string }[];
+  className?: string;
+  secondaryOverride?: React.ReactNode;
+};
+
+export const EnvelopeRendererFileSelector = ({
+  fields,
+  className,
+  secondaryOverride,
+}: EnvelopeRendererFileSelectorProps) => {
+  const { envelopeItems, currentEnvelopeItem, setCurrentEnvelopeItem } = useCurrentEnvelopeRender();
+
+  return (
+    <div className={cn('flex h-fit flex-shrink-0 items-center gap-2 p-4', className)}>
+      {/* Scrollable document tabs */}
+      <div className="flex min-w-0 flex-1 space-x-2 overflow-x-auto">
+        {envelopeItems.map((doc, i) => (
+          <EnvelopeItemSelector
+            key={doc.id}
+            number={i + 1}
+            primaryText={doc.title}
+            secondaryText={
+              secondaryOverride ?? (
+                <Plural
+                  one="1 Field"
+                  other="# Fields"
+                  value={fields.filter((field) => field.envelopeItemId === doc.id).length}
+                />
+              )
+            }
+            isSelected={currentEnvelopeItem?.id === doc.id}
+            buttonProps={{
+              onClick: () => setCurrentEnvelopeItem(doc.id),
+            }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
